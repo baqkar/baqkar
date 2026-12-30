@@ -1,18 +1,57 @@
-# 💫 About Me:
-Currently working on machine learning and time series forecasting projects <br><br>
+# Hi, I'm Georgiy
 
+Data Analytics | Product Analytics | Risk Analytics
 
-# 💻 Tech Stack:
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=9kjjfmhttc-hash&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=9kjjfmhttc-hash&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=9kjjfmhttc-hash&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+University student interested in data-driven decision-making,
+applied statistics, econometrics and machine learning.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## About Me
+
+- Data analysis and business metrics
+- SQL and exploratory data analysis
+- Statistical modeling and hypothesis testing
+- Machine learning and predictive analytics
+- Time series forecasting and financial risk modeling
+
+## Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [Coffee Shop Sales Analytics](https://github.com/9kjjfmhttc-hash/coffee-shop-sales-analytics) | Analysis of 149K transactions, business KPIs, revenue dynamics and product clustering | Python, SQL, K-Means |
+| [NVIDIA Volatility Forecasting](https://github.com/9kjjfmhttc-hash/nvidia-volatility-forecasting) | Financial volatility forecasting, Value at Risk estimation and backtesting | Python, AR-GARCH, Econometrics |
+| [Financial News Classification](https://github.com/9kjjfmhttc-hash/financial-news-classification) | High-dimensional text classification and dimensionality reduction | Python, PCA, SVM, Logistic Regression |
+
+## Tech Stack
+
+### Programming & Databases
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### Data Analysis & Machine Learning
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Statsmodels](https://img.shields.io/badge/Statsmodels-404040?style=for-the-badge)
+
+### Visualization & BI
+
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+## Areas of Interest
+
+- Business and product analytics
+- A/B testing and experimentation
+- Financial risk management
+- Applied econometrics
+- Predictive modeling
 
 ---
-[![](https://komarev.com/ghpvc/?username=9kjjfmhttc-hash&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Open to internship and junior analyst opportunities.
