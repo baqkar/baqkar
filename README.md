@@ -1,4 +1,4 @@
-# Hi, I'm Georgiy
+# Hi, I'm Bakar
 
 Data Analytics | Product Analytics | Risk Analytics
 
