@@ -17,9 +17,10 @@ applied statistics, econometrics and machine learning.
 
 | Project | Description | Technologies |
 |---|---|---|
-| [Coffee Shop Sales Analytics](https://github.com/9kjjfmhttc-hash/coffee-shop-sales-analytics) | Analysis of 149K transactions, business KPIs, revenue dynamics and product clustering | Python, SQL, K-Means |
-| [NVIDIA Volatility Forecasting](https://github.com/9kjjfmhttc-hash/nvidia-volatility-forecasting) | Financial volatility forecasting, Value at Risk estimation and backtesting | Python, AR-GARCH, Econometrics |
-| [Financial News Classification](https://github.com/9kjjfmhttc-hash/financial-news-classification) | High-dimensional text classification and dimensionality reduction | Python, PCA, SVM, Logistic Regression |
+| [Coffee Shop Sales Analytics](https://github.com/baqkar/coffee-shop-sales-analytics) | Analysis of 149K transactions, business KPIs, revenue dynamics and product clustering | Python, SQL, K-Means |
+| [NVIDIA Volatility Forecasting](https://github.com/baqkar/nvidia-volatility-forecasting) | Financial volatility forecasting, Value at Risk estimation and backtesting | Python, AR-GARCH, Econometrics |
+| [Financial News Classification](https://github.com/baqkar/financial-news-classification) | High-dimensional text classification and dimensionality reduction | Python, PCA, SVM, Logistic Regression |
+
 
 ## Tech Stack
 
